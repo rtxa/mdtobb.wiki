@@ -31,16 +31,14 @@ This contains the BBCode tags supported in every forum style. Some forums contai
 
 ## phpBB - aghl.ru
 
-Supports everything from phpBB base forum with the following differences:
-
-**Supported by the forum but not implemented in the Markdown converter**
+**Supports everything from phpBB base forum with the following differences**
 
 - Spoiler: `[spoiler=][/spoiler]` or `[spoiler=TITLE][/spoiler]` (Bugged in this forum, only once per post)
 - Horizontal line: `[hr][/hr]`
 
 ## phpBB - ForoActivo
 
-Supports everything from phpBB base forum with the following differences:
+**Supports everything from phpBB base forum with the following differences**
 
 - Strike: `[strike][/strike]`
 
@@ -58,7 +56,7 @@ Supports everything from phpBB base forum with the following differences:
 
 - Text size: `[size=X][/size]`  
   1. `[size=x-large]`
-  2. `[size=large]`,
+  2. `[size=large]`
   3. `[size=medium]`
   4. `[size=small]`
   5. `[size=x-small]`
@@ -88,6 +86,7 @@ _Further information is required here._
 - Quotes `[quote][/quote]` or `[quote=AUTHOR][/quote]`
 
 **Supported by the forum but not implemented in the Markdown converter**
+
 - Youtube video: `[youtube]VIDEO_ID[/youtube]`
 - Spoiler: `[spoiler][/spoiler]` or `[spoiler=TITLE][/spoiler]`
 - Indent: `[indent][/indent]` Can be used multiple times
