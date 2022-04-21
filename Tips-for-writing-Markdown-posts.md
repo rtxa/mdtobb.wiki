@@ -4,8 +4,7 @@
 
 3. Don't trust in title for images and links. They're useful for hints but not supported in most forums and much less in mobile.
 
-6. Only use one style for lists (I, II... or A, B... or 1, 2...)
-
+4. Only use one style for lists (I, II... or A, B... or 1, 2...)
 
 ## Markdown features not widely available in BBCode
 
