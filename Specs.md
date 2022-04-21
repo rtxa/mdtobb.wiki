@@ -1,8 +1,8 @@
-# Introduction
+# Styles
 
 This contains the BBCode tags supported in every forum style. Some forums contains features that I don't plan to support, mostly because they require a major rewrite in the tokenizer or isn't intended to do Markdown posts. In any case, you can still write BBCode tags manually mixed with the Markdown text.
 
-## phpBB - Community forum
+## phpBB - Base forum
 
 **Supports**
 
@@ -31,17 +31,21 @@ This contains the BBCode tags supported in every forum style. Some forums contai
 
 ## phpBB - aghl.ru
 
-Supports everything from PHP Community Forum with exception:
+Supports everything from phpBB base forum with the following differences:
 
-**Supported by the forum but not implemented**
+**Supported by the forum but not implemented in the Markdown converter**
+
 - Spoiler: `[spoiler=][/spoiler]` or `[spoiler=TITLE][/spoiler]` (Bugged in this forum, only once per post)
 - Horizontal line: `[hr][/hr]`
 
 ## phpBB - ForoActivo
 
+Supports everything from phpBB base forum with the following differences:
 
 - Strike: `[strike][/strike]`
-**Supported by the forum but not implemented in the markdown converter**
+
+**Supported by the forum but not implemented in the Markdown converter**
+
 - Alignment: `[left][/left]`, `[center][/center]`, `[right][/right]` and `[justify][/justify]`
 - Spoiler: `[spoiler][/spoiler]` or `[spoiler=TITLE][/spoiler]` (Bugged in this forum, only once per post)
 - Horizontal line: `[hr]`
@@ -51,7 +55,10 @@ Supports everything from PHP Community Forum with exception:
 - Youtube video: `[youtube]VIDEO_ID[/youtube]`
 
 ## MyBB - Amxxmodx-es
+
 - Youtube video: `[video=youtube][/video]`
+
+_Further information is required here._
 
 ## vBulletin - Alliedmodders
 
@@ -72,7 +79,7 @@ Supports everything from PHP Community Forum with exception:
 - Ordered list: `[list=1][/list]` or `[list=a][/list]` or `[list=i][/list]`
 - Quotes `[quote][/quote]` or `[quote=AUTHOR][/quote]`
 
-**Supported by the forum but not implemented in the markdown converter**
+**Supported by the forum but not implemented in the Markdown converter**
 - Youtube video: `[youtube]VIDEO_ID[/youtube]`
 - Spoiler: `[spoiler][/spoiler]` or `[spoiler=TITLE][/spoiler]`
 - Indent: `[indent][/indent]` Can be used multiple times
@@ -83,4 +90,6 @@ Supports everything from PHP Community Forum with exception:
 
 **Not supported**
 
-- Image: `[previewimg=id;size;align;filename]` requires you to upload everything to his server. So basically you have to add them by hand. There's no way to translate this in the markdown parser so leave a placeholder and add it manually.
+- Image: `[previewimg=id;size;align;filename]` 
+
+Requires you to upload everything to his server. There's no way to translate this in the Markdown parser so leave a placeholder and add it manually.
