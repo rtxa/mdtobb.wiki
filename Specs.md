@@ -1,6 +1,6 @@
 # Introduction
 
-This contains the BBCode tags of every forum I use. Some forums contains features that I don't plan to support, mostly because they require a rewrite in the tokenizer or isn't intended to do Markdown posts. In any case, you can still write BBCode tags manually mixed with the Markdown text.
+This contains the BBCode tags supported in every forum style. Some forums contains features that I don't plan to support, mostly because they require a major rewrite in the tokenizer or isn't intended to do Markdown posts. In any case, you can still write BBCode tags manually mixed with the Markdown text.
 
 ## phpBB - Community forum
 
