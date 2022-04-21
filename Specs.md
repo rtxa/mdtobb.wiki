@@ -10,13 +10,12 @@ This contains the BBCode tags supported in every forum style. Some forums contai
 - Italic text: `[i][/i]`
 - Underline text: `[u][/u]`
 - Text size: `[size=X][/size]`
-  In some way, it represents a decimal number: 0.5, 0.85, 1.0, 1.5, 2.0
+  In some way represents a decimal number: 0.5, 0.85, 1.0, 1.5, 2.0
   1. Tiny: `[size=50]`
   2. Small: `[size=85]`
   3. Normal: `[size=100]`
   4. Large: `[size=150]`
-  5. Huge: `[size=200]`  
-
+  5. Huge: `[size=200]`
 - Text color: `[color=red][/color]` or `[color=#FF0000][/color]`
 - URL: `[url]http://url[/url]` or `[url=http://url]URL text[/url]`
 - Image: `[img][/img]`
@@ -25,7 +24,6 @@ This contains the BBCode tags supported in every forum style. Some forums contai
 - Unordered list: `[list][/list]`
 - Ordered list: `[list=1][/list]` or `[list=A][/list]` or `[list=I][/list]`
 - Quotes `[quote][/quote]` or `[quote=AUTHOR][/quote]`
-
 - Strike text: `[s][/s]`
 - Inline code: `[c][/c]`
 
@@ -47,7 +45,7 @@ This contains the BBCode tags supported in every forum style. Some forums contai
 - Alignment: `[left][/left]`, `[center][/center]`, `[right][/right]` and `[justify][/justify]`
 - Spoiler: `[spoiler][/spoiler]` or `[spoiler=TITLE][/spoiler]` (Bugged in this forum, only once per post)
 - Horizontal line: `[hr]`
-- Hide until post: ``[hide][/hide]`
+- Hide until post: `[hide][/hide]`
 - Embed: `[embed][/embed]`
 - Tables: `[table][tr][td][/td][/tr][/table]`
 - Youtube video: `[youtube]VIDEO_ID[/youtube]`
