@@ -56,6 +56,14 @@ Supports everything from phpBB base forum with the following differences:
 
 ## MyBB - Amxxmodx-es
 
+- Text size: `[size=X][/size]`  
+  1. `[size=x-large]`
+  2. `[size=large]`,
+  3. `[size=medium]`
+  4. `[size=small]`
+  5. `[size=x-small]`
+  6. `[size=xx-small]`
+
 - Youtube video: `[video=youtube][/video]`
 
 _Further information is required here._
@@ -88,8 +96,18 @@ _Further information is required here._
 
 ## Steam BBCode
 
+**Limitations**
+
+- Steam only supports 3 heading levels, `[h1]`, `[h2]`, and `[h3]`.
+
 **Not supported**
 
 - Image: `[previewimg=id;size;align;filename]` 
 
-Requires you to upload everything to his server. There's no way to translate this in the Markdown parser so leave a placeholder and add it manually.
+Image tags by URL are not supported. Requires you to upload everything to his server and then you got an ID referencing that image. There's no way to translate this in the Markdown parser so leave a placeholder and add it manually.
+
+- Spoiler tags
+
+**Supported by the forum but not implemented in the Markdown converter**
+
+- Tables
